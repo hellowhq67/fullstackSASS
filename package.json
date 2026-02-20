@@ -16,7 +16,7 @@
     "@reduxjs/toolkit": "^2.1.0",
     "@uploadthing/react": "^6.2.2",
     "axios": "^1.6.7",
-    "bcrypt": "^5.1.1",
+    "bcrypt": "^6.0.0",
     "bcryptjs": "^2.4.3",
     "bootstrap": "^5.3.2",
     "dotenv": "^16.4.1",
@@ -28,7 +28,7 @@
     "mongoose": "^7.6.6",
     "next": "14.1.0",
     "next-auth": "^4.22.3",
-    "pdfjs-dist": "^4.0.379",
+    "pdfjs-dist": "^4.10.38",
     "puppeteer": "^22.0.0",
     "react": "^18",
     "react-bootstrap": "^2.10.0",
@@ -36,15 +36,15 @@
     "react-dropzone": "^14.2.3",
     "react-hook-form": "^7.50.1",
     "react-konva": "^18.2.10",
-    "react-pdf": "^7.7.0",
+    "react-pdf": "^10.3.0",
     "react-redux": "^9.1.0",
     "react-toastify": "^10.0.4",
     "uploadthing": "^6.3.3"
   },
   "devDependencies": {
     "@types/pdfjs-dist": "^2.10.378",
-    "eslint": "^8",
-    "eslint-config-next": "14.1.0",
+    "eslint": "^10",
+    "eslint-config-next": "16.1.6",
     "file-loader": "^6.2.0"
   }
 }
